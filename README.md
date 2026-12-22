@@ -66,24 +66,6 @@ Performa terbaik secara keseluruhan diraih oleh **AugMix + JS-Loss ($\lambda = 4
 
 > Dataset `cifar-10-batches-py/`, `CIFAR-10-C/`, dan `CIFAR-10-C.tar` tidak ikut diunggah karena ukurannya melebihi batas file GitHub.
 
-## Persiapan & Cara Menjalankan
-
-1. **Instalasi dependensi** (eksperimen dijalankan pada TensorFlow `2.10.1` dengan GPU NVIDIA GeForce RTX 3050 Laptop 4 GB):
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-   *(Pengguna Conda di Windows dapat mengaktifkan CUDA/cuDNN sesuai environment TensorFlow 2.10.1; notebook sudah menyertakan penyesuaian `Library\bin` otomatis.)*
-
-2. **Unduh dan letakkan dataset** di direktori yang sama dengan notebook:
-   - Folder `cifar-10-batches-py/` (dataset CIFAR-10 versi Python dari sumber resmi CIFAR-10).
-   - Folder `CIFAR-10-C/` atau arsip `CIFAR-10-C.tar` (Hendrycks & Dietterich, 2019 — otomatis diekstrak oleh notebook jika berupa `.tar`).
-
-3. **Jalankan notebook:**
-   Buka `Model Training.ipynb` melalui Jupyter / VS Code dan jalankan seluruh sel secara berurutan.
-   - *Catatan:* Notebook menyimpan *checkpoint* CSV langsung di direktori kerja dan mendukung *auto-resume* (`[SKIP]`). Hapus/pindahkan file CSV hasil lama di direktori kerja jika ingin melatih ulang dari awal.
-
 ## Referensi
 
 - Englesson, E., & Azizpour, H. (2021). *Generalized Jensen-Shannon Divergence Loss for Learning with Noisy Labels*.
