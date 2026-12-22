@@ -1,0 +1,38 @@
+# Dataset besar (melebihi batas ukuran file GitHub)
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+CIFAR-10-C/
+CIFAR-10-C.tar
+*.tar
+*.tar.gz
+*.zip
+*.npy
+*.npz
+
+# Checkpoint / bobot model (opsional jika menyimpan model)
+*.h5
+*.keras
+*.weights.h5
+*.ckpt*
+checkpoints/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment & IDE
+.venv/
+venv/
+env/
+.conda/
+.vscode/
+.idea/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
