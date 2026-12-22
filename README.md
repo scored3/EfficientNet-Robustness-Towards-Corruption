@@ -1,6 +1,6 @@
 # EfficientNet-B0 Robustness: AugMix & JS-Loss (Z) on CIFAR-10 / CIFAR-10-C
 
-Eksperimen klasifikasi multi-kelas (10 kelas) menggunakan EfficientNet-B0 (dilatih dari awal / `weights=None`) untuk membandingkan Tanpa AugMix vs. AugMix serta **Generalized Jensen-Shannon Loss (JS-Loss) vs. Cross-Entropy Loss pada proporsi data bersih/kotor `90/10`, `80/20`, dan `70/30`.
+Eksperimen klasifikasi multi-kelas (10 kelas) menggunakan EfficientNet-B0 (dilatih dari awal / `weights=None`) untuk membandingkan Tanpa AugMix vs. AugMix serta Generalized Jensen-Shannon Loss (JS-Loss) vs. Cross-Entropy Loss pada proporsi data bersih/kotor `90/10`, `80/20`, dan `70/30`.
 
 ## Ringkasan Eksperimen
 
