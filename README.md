@@ -1,16 +1,16 @@
 # EfficientNet-B0 Robustness: AugMix & JS-Loss (Z) on CIFAR-10 / CIFAR-10-C
 
-Eksperimen klasifikasi multi-kelas (10 kelas) menggunakan **EfficientNet-B0** (dilatih dari awal / `weights=None`) untuk membandingkan **Tanpa AugMix** vs. **AugMix** serta **Generalized Jensen-Shannon Loss (JS-Loss)** dengan normalisasi penyebut $Z$ vs. **Cross-Entropy Loss** pada proporsi data bersih/kotor `90/10`, `80/20`, dan `70/30`.
+Eksperimen klasifikasi multi-kelas (10 kelas) menggunakan EfficientNet-B0 (dilatih dari awal / `weights=None`) untuk membandingkan Tanpa AugMix vs. AugMix serta **Generalized Jensen-Shannon Loss (JS-Loss) vs. Cross-Entropy Loss pada proporsi data bersih/kotor `90/10`, `80/20`, dan `70/30`.
 
 ## Ringkasan Eksperimen
 
 - **Dataset:** CIFAR-10 (60.000 citra bersih) & CIFAR-10-C (15 korupsi × 5 *severity* berbasis `test_batch`).
-- **Pembagian Data:** 90% Training (54.000 citra) dan 10% Testing (6.000 citra), dilacak dengan `base_id` unik sehingga **bebas citra ganda bersih-kotor** (*zero overlap*) dan bebas kebocoran *train-test*.
+- **Pembagian Data:** 90% Training (54.000 citra) dan 10% Testing (6.000 citra)
 - **Metode:**
   - **Tanpa AugMix:** baseline tanpa augmentasi.
   - **AugMix:** augmentasi geometris + 9 operasi resmi AugMix + *3-way JSD consistency loss*.
 - **Loss & Konfigurasi Utama:**
-  - **JS-Loss** (Englesson & Azizpour, 2021): $\pi_1 = 0.5$, $Z = -(1 - \pi_1)\ln(1 - \pi_1) \approx 0.346574$, bobot $\lambda_{\text{JSD}} = 4.0$.
+  - **JS-Loss** (Englesson & Azizpour, 2021): bobot $\lambda_{\text{JSD}} = 4.0$.
   - **Cross-Entropy:** standar, bobot default $\lambda_{\text{JSD}} = 12.0$ (plus ablasi $\lambda = 4.0, 8.0$).
   - `EPOCHS = 20`, `INIT_LR = 1e-3` (Adam + CosineDecay), `BATCH_SIZE`: 128 (baseline) / 32×3 (AugMix), `SEED = 42`, presisi `float32`.
 
